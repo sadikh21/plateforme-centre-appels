@@ -1,0 +1,17 @@
+{
+  "name": "yeastar-simulator",
+  "version": "1.0.0",
+  "description": "Simulateur du PBX Yeastar pour développer/tester sans matériel réel",
+  "main": "src/serveur.js",
+  "scripts": {
+    "start": "node src/serveur.js",
+    "dev": "nodemon src/serveur.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* Palette institutionnelle ANSD : bleu profond, bleu moyen et bleu clair. */
+:root {
+  --color-slate-50: #f6f9fc;
+  --color-slate-100: #eaf0f6;
+  --color-slate-200: #d4e0eb;
+  --color-slate-300: #b2c6d9;
+  --color-slate-400: #82a0bd;
+  --color-slate-500: #5d83aa;
+  --color-slate-600: #3a669e;
+  --color-slate-700: #2d5789;
+  --color-slate-800: #234d7d;
+  --color-slate-900: #1d4474;
+  --color-slate-950: #102d50;
+
+  --color-blue-50: #f1f8fc;
+  --color-blue-100: #dcedf6;
+  --color-blue-200: #b9ddeb;
+  --color-blue-300: #8cc8df;
+  --color-blue-400: #4ab6d5;
+  --color-blue-500: #3a9fc2;
+  --color-blue-600: #3a669e;
+  --color-blue-700: #2d5789;
+  --color-blue-800: #234d7d;
+  --color-blue-900: #1d4474;
+  --color-blue-950: #102d50;
+
+  --color-emerald-50: #f1f8fc;
+  --color-emerald-100: #dcedf6;
+  --color-emerald-200: #b9ddeb;
+  --color-emerald-300: #8cc8df;
+  --color-emerald-400: #4ab6d5;
+  --color-emerald-500: #3a9fc2;
+  --color-emerald-600: #3a669e;
+  --color-emerald-700: #2d5789;
+  --color-emerald-800: #234d7d;
+  --color-emerald-900: #1d4474;
+  --color-emerald-950: #102d50;
+
+  --color-purple-50: #f1f8fc;
+  --color-purple-100: #dcedf6;
+  --color-purple-200: #b9ddeb;
+  --color-purple-300: #8cc8df;
+  --color-purple-400: #4ab6d5;
+  --color-purple-500: #3a9fc2;
+  --color-purple-600: #3a669e;
+  --color-purple-700: #2d5789;
+  --color-purple-800: #234d7d;
+  --color-purple-900: #1d4474;
+  --color-purple-950: #102d50;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #f6f9fc;
+    color: #172039;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  button, input, select, textarea { font: inherit; }
+  button { border-radius: 0.5rem !important; }
+}
+
+/* Évite les ombres et les dégradés trop marqués pour une interface sobre. */
+@layer utilities {
+  .shadow-xl, .shadow-2xl, .shadow-lg { box-shadow: 0 4px 14px rgb(29 68 116 / 12%); }
+  .rounded-2xl { border-radius: 0.75rem; }
+  .bg-gradient-to-r { background-image: none; background-color: #1d4474; }
+}
